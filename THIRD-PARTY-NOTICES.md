@@ -14,7 +14,8 @@ Taggo is licensed under the GNU AGPL v3 (see `LICENSE`). `Taggo.app` bundles the
 | mutagen | 1.48.1 | GPL-2.0-or-later | https://github.com/quodlibet/mutagen |
 | yt-dlp | 2026.12.06 | Unlicense | https://github.com/yt-dlp/yt-dlp |
 | yt-dlp-ejs | 0.9.0 | Unlicense, MIT, ISC | https://github.com/yt-dlp/ejs |
-| FFmpeg (ffmpeg, ffprobe) | 9.0.2 | LGPL-2.1-or-later | https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz |
+| FFmpeg для macOS (ffmpeg, ffprobe) | 9.0.2 | LGPL-2.1-or-later | https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz |
+| FFmpeg для Windows (сборка BtbN, LGPL) | 9.1 | LGPL-2.1-or-later | https://github.com/BtbN/FFmpeg-Builds |
 | Deno | 2.9.9 | MIT | https://github.com/denoland/deno |
 | pycryptodomex | 3.24.2 | BSD, Public Domain | https://github.com/Legrandin/pycryptodome |
 | certifi | 2026.11.20 | MPL-2.0 | https://github.com/certifi/python-certifi |
@@ -35,6 +36,8 @@ FFmpeg собран из официальных исходников без `--e
 ```
 
 FFmpeg is built from the official source above, LGPL only (no `--enable-gpl`, no `--enable-nonfree`), with the configure line shown.
+
+В Windows-версии essentia и numpy нет (DJ mode там пока выключен).
 
 ## Библиотеки внутри essentia / Libraries bundled by essentia
 
