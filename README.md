@@ -7,6 +7,14 @@ Taggo — программа для macOS и Windows, которая приво�
 - Находит теги, обложки и тексты (Genius, Apple Music, MusicBrainz).
 - Считает тональность (Camelot) и BPM для rekordbox.
 
+![Главная: очередь скачиваний и задач](docs/screenshots/queue.png)
+
+| Теги, обложки и тексты | DJ mode: тональность и BPM |
+|---|---|
+| ![Вкладка «Теги»](docs/screenshots/tags.png) | ![DJ mode](docs/screenshots/dj-mode.png) |
+
+<img src="docs/screenshots/download.png" width="620" alt="Окно скачивания: альбом, плейлист, DJ mode или микс">
+
 ## Установка на Mac
 
 Нужен Mac на Apple Silicon (M1 и новее) с macOS 15 или новее.
