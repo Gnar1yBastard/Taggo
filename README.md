@@ -109,8 +109,8 @@
 
 Mac на Apple Silicon (M1 и новее) с macOS 15 или новее.
 
-1. Открой [последний релиз](https://github.com/Gnar1yBastard/Taggo/releases/latest) и скачай файл, который заканчивается на `arm64.zip`.
-2. Распакуй и перетащи `Taggo.app` в «Программы».
+1. Открой [последний релиз](https://github.com/Gnar1yBastard/Taggo/releases/latest) и скачай файл, который заканчивается на `.dmg`.
+2. Открой его и перетащи Taggo в папку «Программы», прямо в том же окне.
 3. При первом запуске macOS остановит программу: она не подписана в Apple. Закрой предупреждение, открой «Системные настройки → Конфиденциальность и безопасность» и внизу нажми «Всё равно открыть». Это нужно один раз.
 
 <p>
@@ -165,7 +165,7 @@ Taggo проверяет обновления раз в сутки, а ещё п
 
 **Taggo** is a music tagger that does the work by itself. It finds tags (Apple Music, MusicBrainz, SoundCloud), covers and lyrics (Genius) and writes them into your files. It also downloads music from YouTube and SoundCloud, cuts mixes into tracks by their chapters, and detects key (Camelot) and BPM that rekordbox reads on import.
 
-**macOS** (Apple Silicon, macOS 15+): from the [latest release](https://github.com/Gnar1yBastard/Taggo/releases/latest) download the file ending in `arm64.zip`, unzip it and move `Taggo.app` to Applications. On first launch allow it in System Settings → Privacy & Security → Open Anyway (the app is not notarized).
+**macOS** (Apple Silicon, macOS 15+): from the [latest release](https://github.com/Gnar1yBastard/Taggo/releases/latest) download the file ending in `.dmg`, open it and drag Taggo to Applications. On first launch allow it in System Settings → Privacy & Security → Open Anyway (the app is not notarized).
 
 **Windows** (10/11, 64-bit): from the [installer release](https://github.com/Gnar1yBastard/Taggo/releases/tag/v1.0.7) download the file ending in `setup.exe` (per-user install, no admin rights; SmartScreen: More info → Run anyway), or unzip the `win64.zip` one. The app then updates itself.
 
