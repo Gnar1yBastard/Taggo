@@ -1,0 +1,19 @@
+# окружение и инструменты сборки
+venv/
+build-deps/
+# результаты сборки
+build-app/
+dist-app/
+build-win/
+dist-win/
+dist/
+# служебное
+__pycache__/
+*.pyc
+.DS_Store
+._*
+*.bundle
+# ключи
+*.pem
+# личные исправления миксов, программа хранит их в своей папке данных
+src/mix-fixes.json

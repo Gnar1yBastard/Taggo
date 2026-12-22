@@ -1,0 +1,13 @@
+# Taggo for Windows: the same versions as the macOS build, without essentia/numpy (no Windows build of essentia)
+PyQt6==6.12.0
+PyQt6-Qt6==6.12.0
+mutagen==1.48.1
+yt-dlp[default]==2026.12.6
+yt-dlp-ejs==0.9.0
+requests==2.34.2
+urllib3==2.8.0
+certifi==2026.11.20
+pycryptodomex==3.24.2
+websockets==17.4
+brotli==1.2.1
+pyinstaller==6.22.3
